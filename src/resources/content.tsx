@@ -1,21 +1,24 @@
-import { About, Blog, Gallery, Home, Newsletter, Person, Social, Work } from "@/types";
-import { Line, Row, Text } from "@once-ui-system/core";
+import {
+  About,
+  Blog,
+  Gallery,
+  Home,
+  Newsletter,
+  Person,
+  Social,
+  Work,
+} from "@/types";
+import { Line, Row, Text, SmartLink } from "@once-ui-system/core";
 
 const person: Person = {
-  firstName: "Selene",
-  lastName: "Yu",
-  name: `Selene Yu`,
-  role: "Design Engineer",
-  avatar: "/images/avatar.jpg",
-  email: "example@gmail.com",
-  location: "Asia/Jakarta", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
-  languages: ["English", "Bahasa"], // optional: Leave the array empty if you don't want to display languages
-};
-
-const newsletter: Newsletter = {
-  display: true,
-  title: <>Subscribe to {person.firstName}'s Newsletter</>,
-  description: <>My weekly newsletter about creativity and engineering</>,
+  firstName: "Mahdi",
+  lastName: "Bayat",
+  name: `Mahdi Bayat`,
+  role: "Frontend Engineer",
+  avatar: "/images/mahdibayat.jpg",
+  email: "mahdibayat2@hotmail.com",
+  location: "Asia/Tehran", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
+  languages: [], // optional: Leave the array empty if you don't want to display languages
 };
 
 const social: Social = [
@@ -25,25 +28,13 @@ const social: Social = [
   {
     name: "GitHub",
     icon: "github",
-    link: "https://github.com/once-ui-system",
+    link: "https://github.com/Mahdibayat",
     essential: true,
   },
   {
     name: "LinkedIn",
     icon: "linkedin",
-    link: "https://www.linkedin.com/company/once-ui/",
-    essential: true,
-  },
-  {
-    name: "Instagram",
-    icon: "instagram",
-    link: "https://www.instagram.com/once_ui/",
-    essential: false,
-  },
-  {
-    name: "Threads",
-    icon: "threads",
-    link: "https://www.threads.com/@once_ui",
+    link: "www.linkedin.com/in/mahdi-bayat-2aa8492a0",
     essential: true,
   },
   {
@@ -60,24 +51,32 @@ const home: Home = {
   label: "Home",
   title: `${person.name}'s Portfolio`,
   description: `Portfolio website showcasing my work as a ${person.role}`,
-  headline: <>Building bridges between design and code</>,
+  headline: <>Frontend Engineer</>,
   featured: {
     display: true,
     title: (
       <Row gap="12" vertical="center">
-        <strong className="ml-4">Once UI</strong>{" "}
+        <strong className="ml-4">React</strong>{" "}
         <Line background="brand-alpha-strong" vert height="20" />
         <Text marginRight="4" onBackground="brand-medium">
-          Featured work
+          NextJs
         </Text>
+        <Line background="brand-alpha-strong" vert height="20" />
+        <Text marginRight="4">Typescript</Text>
       </Row>
     ),
-    href: "/work/building-once-ui-a-customizable-design-system",
+    href: "#",
   },
   subline: (
     <>
-    I'm Selene, a design engineer at <Text as="span" size="xl" weight="strong">ONCE UI</Text>, where I craft intuitive <br /> user experiences. After hours, I build my own projects.
-</>
+      Frontend developer with{" "}
+      <Text as="span" size="xl" weight="strong">
+        6+
+      </Text>{" "}
+      years of experience working with React, Next.js, and TypeScript. Built
+      production-grade applications in airline, Web3/NFT, and vehicle tracking
+      industries.
+    </>
   ),
 };
 
@@ -85,7 +84,7 @@ const about: About = {
   path: "/about",
   label: "About",
   title: `About – ${person.name}`,
-  description: `Meet ${person.name}, ${person.role} from ${person.location}`,
+  description: `Lead Frontend Developer responsible for building and maintaining airline web applications using React, Next.js, TypeScript, and Tailwind.`,
   tableOfContent: {
     display: true,
     subItems: false,
@@ -94,7 +93,7 @@ const about: About = {
     display: true,
   },
   calendar: {
-    display: true,
+    display: false,
     link: "https://cal.com",
   },
   intro: {
@@ -102,9 +101,9 @@ const about: About = {
     title: "Introduction",
     description: (
       <>
-        Selene is a Jakarta-based design engineer with a passion for transforming complex challenges
-        into simple, elegant design solutions. Her work spans digital interfaces, interactive
-        experiences, and the convergence of design and technology.
+        Developed high-performance booking flows Improved UI consistency and
+        code architecture Integrated internal APIs and enhanced UX across the
+        platform
       </>
     ),
   },
@@ -113,23 +112,28 @@ const about: About = {
     title: "Work Experience",
     experiences: [
       {
-        company: "FLY",
-        timeframe: "2022 - Present",
-        role: "Senior Design Engineer",
+        company: "Flysepehran",
+        timeframe: "April 2023 - Present",
+        role: "Frontend Developer",
         achievements: [
           <>
-            Redesigned the UI/UX for the FLY platform, resulting in a 20% increase in user
-            engagement and 30% faster load times.
+            FlySepehran is an airline company. I worked as the Lead Frontend
+            Developer, responsible for developing and maintaining
+            flysepehran.com
           </>,
           <>
-            Spearheaded the integration of AI tools into design workflows, enabling designers to
-            iterate 50% faster.
+            booking.flysepehran.com using Next.js, React, and TypeScript.
+            Focused on multi-language support, security, and performance
+            optimization. <br />
+            <SmartLink href="https://flysepehran.com">
+              flysepehran.com
+            </SmartLink>
           </>,
         ],
         images: [
           // optional: leave the array empty if you don't want to display images
           {
-            src: "/images/projects/project-01/cover-01.jpg",
+            src: "/images/projects/flysepehran/flysepehran.avif",
             alt: "Once UI Project",
             width: 16,
             height: 9,
@@ -137,20 +141,67 @@ const about: About = {
         ],
       },
       {
-        company: "Creativ3",
-        timeframe: "2018 - 2022",
-        role: "Lead Designer",
+        company: "Xitonix",
+        timeframe: "July 2021 – Present",
+        role: "Frontend Developer",
         achievements: [
           <>
-            Developed a design system that unified the brand across multiple platforms, improving
-            design consistency by 40%.
+            7Working alongside my other projects, I have been responsible for
+            developing and maintaining the company’s frontend web platforms
           </>,
           <>
-            Led a cross-functional team to launch a new product line, contributing to a 15% increase
-            in overall company revenue.
+            admin panels, PWA, tracking systems, and related web applications.
+            The company specializes in vehicle security and GPS tracking
+            solutions.
+            <br />
+            <SmartLink href="https://xitonix.com"> xitonix.com</SmartLink>
+          </>,
+        ],
+        images: [
+          // optional: leave the array empty if you don't want to display images
+          {
+            src: "/images/projects/xitonix/xitonix.avif",
+            alt: "Once UI Project",
+            width: 16,
+            height: 9,
+          },
+        ],
+      },
+      {
+        company: "Synthetics Solutions (Miami, USA), Miami",
+        timeframe: "October 2022 – March 2023",
+        role: "Frontend - web3",
+        achievements: [
+          <>
+            Worked with Synthetics Solutions (Miami, USA), a company focused on
+            NFT and Web3 development on the Solana network. Contributed to
+            various innovative projects and concepts. syntheticsolutions
           </>,
         ],
         images: [],
+      },
+      {
+        company: "hoomaan.co",
+        timeframe: "November 2019 – October 2022",
+        role: "Frontend Developer",
+        achievements: [
+          <>
+            The company specializes in website design, mobile application
+            development, and SEO. This was where I began my professional career
+            in frontend development.
+          </>,
+          <>
+            <SmartLink href="https://shenasamelk.com/">Shenasa Melk</SmartLink>
+          </>,
+        ],
+        images: [
+          {
+            src: "/images/projects/shenasamelk/shenasamelk.avif",
+            alt: "shenasa Project",
+            width: 16,
+            height: 9,
+          },
+        ],
       },
     ],
   },
@@ -159,12 +210,13 @@ const about: About = {
     title: "Studies",
     institutions: [
       {
-        name: "University of Jakarta",
-        description: <>Studied software engineering.</>,
-      },
-      {
-        name: "Build the Future",
-        description: <>Studied online marketing and personal branding.</>,
+        name: "Kashmar University of Higher Education, Kashmar B.Sc",
+        description: (
+          <>
+            B.Sc. in Water Engineering (with focus on data analysis and software
+            modeling)
+          </>
+        ),
       },
     ],
   },
@@ -173,72 +225,47 @@ const about: About = {
     title: "Technical skills",
     skills: [
       {
-        title: "Figma",
-        description: (
-          <>Able to prototype in Figma with Once UI with unnatural speed.</>
-        ),
+        title: "",
+        description: null,
         tags: [
           {
-            name: "Figma",
-            icon: "figma",
+            name: "React",
+            icon: "react",
+          },
+          {
+            name: "NextJs",
+            icon: "nextJs",
+          },
+          {
+            name: "Typescript",
+            icon: "typescript",
+          },
+          {
+            name: "nodeJs",
+            icon: "nodeJs",
+          },
+          {
+            name: "git",
+            icon: "git",
+          },
+          {
+            name: "web3",
+            icon: "web3",
+          },
+          {
+            name: "Tailwind",
+            icon: "tailwind",
+          },
+          {
+            name: "leaflet",
+            icon: "leaflet",
           },
         ],
         // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/cover-02.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-          {
-            src: "/images/projects/project-01/cover-03.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-        ],
-      },
-      {
-        title: "Next.js",
-        description: (
-          <>Building next gen apps with Next.js + Once UI + Supabase.</>
-        ),
-        tags: [
-          {
-            name: "JavaScript",
-            icon: "javascript",
-          },
-          {
-            name: "Next.js",
-            icon: "nextjs",
-          },
-          {
-            name: "Supabase",
-            icon: "supabase",
-          },
-        ],
-        // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/cover-04.jpg",
-            alt: "Project image",
-            width: 16,
-            height: 9,
-          },
-        ],
+        images: [],
       },
     ],
   },
-};
-
-const blog: Blog = {
-  path: "/blog",
-  label: "Blog",
-  title: "Writing about design and tech...",
-  description: `Read what ${person.name} has been up to recently`,
-  // Create new blog posts by adding a new .mdx file to app/blog/posts
-  // All posts will be listed on the /blog route
 };
 
 const work: Work = {
@@ -250,55 +277,4 @@ const work: Work = {
   // All projects will be listed on the /home and /work routes
 };
 
-const gallery: Gallery = {
-  path: "/gallery",
-  label: "Gallery",
-  title: `Photo gallery – ${person.name}`,
-  description: `A photo collection by ${person.name}`,
-  // Images by https://lorant.one
-  // These are placeholder images, replace with your own
-  images: [
-    {
-      src: "/images/gallery/horizontal-1.jpg",
-      alt: "image",
-      orientation: "horizontal",
-    },
-    {
-      src: "/images/gallery/vertical-4.jpg",
-      alt: "image",
-      orientation: "vertical",
-    },
-    {
-      src: "/images/gallery/horizontal-3.jpg",
-      alt: "image",
-      orientation: "horizontal",
-    },
-    {
-      src: "/images/gallery/vertical-1.jpg",
-      alt: "image",
-      orientation: "vertical",
-    },
-    {
-      src: "/images/gallery/vertical-2.jpg",
-      alt: "image",
-      orientation: "vertical",
-    },
-    {
-      src: "/images/gallery/horizontal-2.jpg",
-      alt: "image",
-      orientation: "horizontal",
-    },
-    {
-      src: "/images/gallery/horizontal-4.jpg",
-      alt: "image",
-      orientation: "horizontal",
-    },
-    {
-      src: "/images/gallery/vertical-3.jpg",
-      alt: "image",
-      orientation: "vertical",
-    },
-  ],
-};
-
-export { person, social, newsletter, home, about, blog, work, gallery };
+export { person, social, home, about, work };
