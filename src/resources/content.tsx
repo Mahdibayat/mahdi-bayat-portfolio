@@ -1,14 +1,5 @@
-import {
-  About,
-  Blog,
-  Gallery,
-  Home,
-  Newsletter,
-  Person,
-  Social,
-  Work,
-} from "@/types";
-import { Line, Row, Text, SmartLink } from "@once-ui-system/core";
+import { About, Home, Person, Social, Work } from "@/types";
+import { Line, Row, SmartLink, Text } from "@once-ui-system/core";
 
 const person: Person = {
   firstName: "Mahdi",
@@ -53,7 +44,7 @@ const home: Home = {
   description: `Portfolio website showcasing my work as a ${person.role}`,
   headline: <>Frontend Engineer</>,
   featured: {
-    display: true,
+    display: false,
     title: (
       <Row gap="12" vertical="center">
         <strong className="ml-4">React</strong>{" "}
@@ -277,4 +268,4 @@ const work: Work = {
   // All projects will be listed on the /home and /work routes
 };
 
-export { person, social, home, about, work };
+export { about, home, person, social, work };
